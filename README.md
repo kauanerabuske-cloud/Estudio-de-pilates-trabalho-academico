@@ -1,6 +1,10 @@
 # Equilíbrio Ativo — Pilates e Funcional
 
-Site institucional responsivo de um estúdio conceitual voltado à terceira idade, desenvolvido como projeto acadêmico. Não representa um estabelecimento em funcionamento.
+## Sobre o projeto
+
+Este site foi desenvolvido como parte de um trabalho acadêmico da disciplina de Empreendedorismo, durante a graduação em Educação Física. A proposta da disciplina era criar uma empresa fictícia. A partir disso, desenvolvi um site institucional para o Equilíbrio Ativo, um estúdio conceitual de Pilates e treinamento funcional com foco na terceira idade.
+
+O site foi criado exclusivamente para fins acadêmicos e de demonstração de desenvolvimento web. A empresa é fictícia e o site não será utilizado comercialmente. Por esse motivo, algumas informações, como preços, horários, contatos e serviços, podem não corresponder integralmente às demais informações do trabalho acadêmico, e nem todas as funcionalidades estão operacionais ou integradas a serviços reais. Não é possível realizar agendamentos reais pelo site.
 
 ## Tecnologias
 
@@ -16,12 +20,12 @@ python -m http.server 8000
 
 Acesse [http://localhost:8000](http://localhost:8000).
 
-## Funcionalidades
+## Recursos demonstrados
 
 - Navegação multipágina responsiva e acessível por teclado.
-- Apresentação de modalidades, planos e conteúdos educativos.
-- Formulários com validação e preparação de mensagem quando não há serviço de envio configurado.
-- Configurações comerciais centralizadas e métricas opcionais com consentimento.
+- Apresentação conceitual de modalidades, planos e conteúdos educativos.
+- Interface de contato e agendamento, com validação local de formulários.
+- Configuração centralizada e estrutura opcional para métricas, sem integração real ativa.
 - Imagens de capa em WebP, com PNG como alternativa.
 
 ## Estrutura
@@ -52,17 +56,13 @@ index.html
 ... páginas internas em português
 ```
 
-## Configuração
-
-`js/config.js` centraliza informações comerciais. Contatos reais e métricas permanecem desativados até serem configurados. O formulário não simula envio sem serviço configurado. Não adicione segredos ou dados pessoais ao JavaScript público.
-
 ## Validação
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-A validação estática verifica referências internas, recursos e a ordem de CSS/JS. Os JSONs em `tests/reports/` são relatórios históricos, não resultados da versão atual. Antes de publicar, teste visualmente todas as páginas, navegação por teclado, formulários e a prévia de hospedagem. Consulte [arquitetura](docs/architecture.md).
+A validação estática verifica referências internas, recursos e a ordem de CSS/JS. Os JSONs em `tests/reports/` são relatórios históricos. Consulte [a documentação de arquitetura](docs/architecture.md) para conhecer as decisões técnicas do projeto.
 
 ## Autoria
 

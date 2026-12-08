@@ -1,4 +1,3 @@
-/* Equilíbrio Ativo — JavaScript sem dependências externas. */
 (() => {
   'use strict';
   const config = window.EQUILIBRIO_CONFIG || {};
@@ -7,7 +6,6 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const brl = (amount) => Number(amount).toLocaleString('pt-BR', {style:'currency',currency:'BRL'});
 
-  // Informações editáveis sem modificar o HTML.
   $$('[data-config="launchText"]').forEach(el => { el.textContent = config.launchStatus === 'aberto' ? 'Estúdio aberto · venha nos conhecer' : (config.launchText || 'Em breve'); });
   $$('[data-config="statusShort"]').forEach(el => { el.textContent = config.launchStatus === 'aberto' ? 'Estamos abertos' : 'Estamos chegando'; });
   $$('[data-config="address"]').forEach(el => { el.textContent = config.address || `${config.neighborhood || 'Coqueiros'}, ${config.city || 'Florianópolis'}/${config.state || 'SC'}`; });
@@ -18,7 +16,6 @@
   const year = $('#copyright-year');
   if (year) year.textContent = new Date().getFullYear();
 
-  // Links de contato visíveis somente se foram realmente configurados.
   const phone = String(config.phoneWhatsApp || '').replace(/\D/g, '');
   const validPhone = /^55\d{10,11}$/.test(phone);
   const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(config.email || '');
@@ -42,7 +39,6 @@
     else el.hidden = true;
   });
 
-  // Menu mobile com navegação por teclado, clique fora e tecla Esc.
   const menuButton = $('.menu-toggle');
   const menu = $('#main-nav');
   function closeMenu(restoreFocus = false) {
@@ -77,7 +73,6 @@
     window.matchMedia('(min-width: 1251px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
   }
 
-  // Botão voltar ao topo.
   const backTop = $('.back-to-top');
   if (backTop) {
     const updateTop = () => { backTop.hidden = window.scrollY < 480; };
@@ -86,7 +81,6 @@
     backTop.addEventListener('click', () => window.scrollTo({top:0,behavior:reducedMotion.matches?'instant':'smooth'}));
   }
 
-  // Ao seguir um CTA de plano ou aula experimental, preencher interesse e mensagem.
   const planParam = new URLSearchParams(window.location.search).get('plano');
   const params = new URLSearchParams(window.location.search);
   const interestParam = params.get('interesse');
@@ -106,7 +100,6 @@
     }
   }
 
-  // Formulário honesto: sem serviço configurado, prepara a mensagem e não simula envio.
   const form = $('#contact-form');
   if (form) {
     const formButton = $('#form-submit');
