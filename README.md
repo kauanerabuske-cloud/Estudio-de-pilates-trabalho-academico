@@ -6,6 +6,10 @@
 
 Versão demonstrativa hospedada na Vercel, exclusivamente para fins acadêmicos e de portfólio.
 
+[![Captura da página inicial do Estúdio Equilíbrio Ativo](docs/screenshots/homepage.webp)](https://estudio-equilibrio-ativo.vercel.app/)
+
+*Página inicial do site. Clique na imagem para acessar a demonstração.*
+
 ## Sobre o projeto
 
 Este site foi desenvolvido como parte de um trabalho acadêmico da disciplina de Empreendedorismo, durante a graduação em Educação Física. A proposta da disciplina era criar uma empresa fictícia. A partir disso, desenvolvi um site institucional para o Equilíbrio Ativo, um estúdio conceitual de Pilates e treinamento funcional com foco na terceira idade.
