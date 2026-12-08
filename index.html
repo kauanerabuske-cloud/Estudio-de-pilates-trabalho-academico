@@ -14,7 +14,7 @@
   <meta property="og:title" content="Pilates e funcional para a terceira idade em Coqueiros | Equilíbrio Ativo">
   <meta property="og:description" content="Pilates e treinamento funcional para pessoas na terceira idade em Coqueiros, Florianópolis. Turmas pequenas, atenção personalizada e foco em autonomia.">
   <meta property="og:url" content="https://estudioequilibrioativo.com.br/">
-  <meta property="og:image" content="https://estudioequilibrioativo.com.br/assets/images/organic-hero-1800.png">
+  <meta property="og:image" content="https://estudioequilibrioativo.com.br/assets/images/hero/hero-desktop-1800.png">
   <meta property="og:image:width" content="1800">
   <meta property="og:image:height" content="1200">
   <meta property="og:image:alt" content="Imagem conceitual: duas pessoas da terceira idade se movimentam em colchonetes sob orientação de uma profissional, em ambiente de">
@@ -26,7 +26,7 @@
   <link rel="icon" type="image/png" href="assets/icons/favicon.png">
   <link rel="apple-touch-icon" href="assets/icons/favicon.png">
   <script defer src="js/config.js"></script>
-  <script defer src="js/script.js"></script>
+  <script defer src="js/main.js"></script>
   <script defer src="js/indicadores.js"></script>
   <script type="application/ld+json">
     {
@@ -40,11 +40,11 @@
       }
     }
   </script>
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/direcao-de-arte.css">
-  <link rel="stylesheet" href="css/organic-modern-wellness.css">
-  <link rel="stylesheet" href="css/logo-cabecalho-equilibrio.css">
-  <link rel="stylesheet" href="css/hero-imersivo.css">
+  <link rel="stylesheet" href="css/base/styles.css">
+  <link rel="stylesheet" href="css/themes/direcao-de-arte.css">
+  <link rel="stylesheet" href="css/themes/organic-modern-wellness.css">
+  <link rel="stylesheet" href="css/components/logo-cabecalho-equilibrio.css">
+  <link rel="stylesheet" href="css/pages/hero-imersivo.css">
 </head>
 <body class="page-index">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -58,7 +58,7 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html" aria-label="Equilíbrio Ativo Pilates e Funcional — voltar ao início">
-        <img class="brand-logo-original" src="assets/images/logo-horizontal-equilibrio-ativo.png" alt="" width="930" height="346">
+        <img class="brand-logo-original" src="assets/logos/logo-horizontal-equilibrio-ativo.png" alt="" width="930" height="346">
       </a>
       <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
         <a href="index.html" aria-current="page">Início</a>
@@ -108,8 +108,8 @@
         </div>
         <figure class="atelier-hero__visual organic-hero-photo">
           <picture>
-            <source media="(max-width: 767px)" srcset="assets/images/organic-hero-portrait.png" type="image/png">
-            <img src="assets/images/organic-hero-1800.png" alt="Pessoas da terceira idade praticando exercícios com orientação profissional" width="1800" height="1200" decoding="async" fetchpriority="high">
+            <source media="(max-width: 767px)" srcset="assets/images/hero/hero-mobile.png" type="image/png">
+            <img src="assets/images/hero/hero-desktop-1800.png" alt="Pessoas da terceira idade praticando exercícios com orientação profissional" width="1800" height="1200" decoding="async" fetchpriority="high">
           </picture>
           <figcaption>Imagem conceitual · não retrata alunas, equipe ou imóvel reais</figcaption>
         </figure>
@@ -122,7 +122,7 @@
     <section class="atelier-principle" aria-label="Nosso propósito">
       <div class="container atelier-principle__inner">
         <span class="atelier-principle__leaf" aria-hidden="true">
-          <img src="assets/images/logo-horizontal-equilibrio-ativo.png" alt="" width="930" height="346">
+          <img src="assets/logos/logo-horizontal-equilibrio-ativo.png" alt="" width="930" height="346">
         </span>
         <p>Não existe um único jeito de se mover. <em>Existe o seu.</em></p>
         <span class="atelier-principle__number">EA / 2027</span>
@@ -147,9 +147,9 @@
 
             <div class="atelier-move__visual atelier-move__visual--mint organic-service-photo">
               <picture>
-                <source sizes="(max-width:760px) 100vw, 42vw" srcset="assets/images/organic-pilates-650.webp 650w, assets/images/organic-pilates-1000.webp 1000w" type="image/webp">
+                <source sizes="(max-width:760px) 100vw, 42vw" srcset="assets/images/services/pilates-650.webp 650w, assets/images/services/pilates-1000.webp 1000w" type="image/webp">
                 <img
-                  src="assets/images/organic-pilates-1000.webp"
+                  src="assets/images/services/pilates-1000.webp"
                   alt="Imagem conceitual de mulher idosa praticando Pilates no reformer com acompanhamento de uma instrutora"
                   width="1000"
                   height="540"
@@ -171,9 +171,9 @@
 
             <div class="atelier-move__visual atelier-move__visual--coral organic-service-photo">
               <picture>
-                <source sizes="(max-width:760px) 100vw, 42vw" srcset="assets/images/organic-funcional-650.webp 650w, assets/images/organic-funcional-1000.webp 1000w" type="image/webp">
+                <source sizes="(max-width:760px) 100vw, 42vw" srcset="assets/images/services/funcional-650.webp 650w, assets/images/services/funcional-1000.webp 1000w" type="image/webp">
                 <img
-                  src="assets/images/organic-funcional-1000.webp"
+                  src="assets/images/services/funcional-1000.webp"
                   alt="Imagem conceitual de mulher idosa realizando exercício de equilíbrio com orientação profissional em estúdio de treinamento funcional"
                   width="1000"
                   height="540"
@@ -251,7 +251,7 @@
       </div>
       <div class="atelier-footer__aside">
         <a class="brand footer-brand" href="index.html" aria-label="Equilíbrio Ativo Pilates e Funcional — voltar ao início">
-          <img class="brand-logo-original" src="assets/images/simbolo-branco.png" alt="Equilíbrio Ativo" width="930" height="346">
+          <img class="brand-logo-original" src="assets/logos/simbolo-branco.png" alt="Equilíbrio Ativo" width="930" height="346">
         </a>
         <p>Coqueiros · Florianópolis/SC</p>
         <p>Um espaço planejado para a terceira idade, acolhendo diferentes trajetórias</p>
