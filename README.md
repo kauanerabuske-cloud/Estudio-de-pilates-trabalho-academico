@@ -4,7 +4,7 @@ Site institucional responsivo de um estúdio conceitual voltado à terceira idad
 
 ## Tecnologias
 
-HTML5, CSS3, JavaScript sem frameworks e Python para geração opcional de sitemap.
+HTML5, CSS3, JavaScript sem frameworks e Python (utilitários e validação). Não há build obrigatório nem dependências para executar o site.
 
 ## Executar localmente
 
@@ -14,21 +14,56 @@ cd Estudio-de-pilates-trabalho-academico
 python -m http.server 8000
 ```
 
-Acesse http://localhost:8000. Não é necessário instalar dependências para o site.
+Acesse [http://localhost:8000](http://localhost:8000).
+
+## Funcionalidades
+
+- Navegação multipágina responsiva e acessível por teclado.
+- Apresentação de modalidades, planos e conteúdos educativos.
+- Formulários com validação e preparação de mensagem quando não há serviço de envio configurado.
+- Configurações comerciais centralizadas e métricas opcionais com consentimento.
+- Imagens de capa em WebP, com PNG como alternativa.
 
 ## Estrutura
 
-- HTML na raiz: páginas e rotas públicas estáveis.
-- `assets/`: imagens, logotipos e ícones.
-- `css/`: base, temas, componentes e estilos específicos.
-- `js/`: configuração, interações e indicadores opcionais.
-- `scripts/`: utilitários de manutenção.
-- `tests/reports/`: relatórios históricos, não uma suíte executável.
+```text
+assets/
+  icons/
+  images/
+    brand/
+    hero/
+    services/
+    studio/
+css/
+  main.css
+  home.css
+js/
+  config.js
+  main.js
+  analytics.js
+scripts/
+  generate-sitemap.py
+tests/
+  reports/
+  test_site.py
+docs/
+  architecture.md
+index.html
+... páginas internas em português
+```
 
 ## Configuração
 
-`js/config.js` centraliza informações comerciais. Contatos reais e métricas permanecem desativados até serem configurados. O formulário não simula envio sem serviço configurado.
+`js/config.js` centraliza informações comerciais. Contatos reais e métricas permanecem desativados até serem configurados. O formulário não simula envio sem serviço configurado. Não adicione segredos ou dados pessoais ao JavaScript público.
 
 ## Validação
 
-Revise navegação, imagens, menu por teclado, formulário e responsividade antes de publicar. Consulte [arquitetura](docs/architecture.md).
+```bash
+python -m unittest discover -s tests -v
+```
+
+A validação estática verifica referências internas, recursos e a ordem de CSS/JS. Os JSONs em `tests/reports/` são relatórios históricos, não resultados da versão atual. Antes de publicar, teste visualmente todas as páginas, navegação por teclado, formulários e a prévia de hospedagem. Consulte [arquitetura](docs/architecture.md).
+
+## Autoria
+
+Kauane Rabuske de Oliveira — desenvolvimento web e design de interface.
