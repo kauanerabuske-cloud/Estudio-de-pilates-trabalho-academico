@@ -1,7 +1,4 @@
 #!/usr/bin/env python3
-"""Gera sitemap.xml apenas após um domínio real ser registrado.
-Execução: python scripts/generate-sitemap.py https://dominio-registrado.com.br
-"""
 from pathlib import Path
 from urllib.parse import urlparse
 import sys

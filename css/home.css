@@ -1,8 +1,3 @@
-/* HERO IMERSIVO — Equilíbrio Ativo
-   Carregar após main.css, somente em index.html.
-   Não modifica outras páginas nem as cores da marca. */
-
-/* Remove a linha superior, sem esconder o nome do estúdio. */
 .page-index .atelier-hero__rule {
   border-top: 0 !important;
   padding-top: 0 !important;
@@ -11,7 +6,6 @@
 }
 .page-index .atelier-hero__rule span:last-child { display: none; }
 
-/* Imagem ampla atrás de um painel editorial, como na referência. */
 .page-index .atelier-hero {
   padding-top: 20px;
   background: #FAF8F5;
@@ -66,7 +60,7 @@
 .page-index .atelier-hero__copy .hero-actions {
   gap: 12px;
 }
-/* O figure fica atrás do painel de texto. */
+
 .page-index .atelier-hero__grid .organic-hero-photo {
   position: absolute !important;
   inset: 0 !important;
@@ -121,7 +115,6 @@
   margin-top: 16px;
 }
 
-/* No celular o texto fica ANTES da imagem, evitando sua sobreposição. */
 @media (max-width: 767px) {
   .page-index .atelier-hero { padding-top: 16px; }
   .page-index .atelier-hero__grid {

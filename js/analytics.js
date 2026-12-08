@@ -1,9 +1,3 @@
-/*
- * Integração opcional de indicadores.
- * DESLIGADA por padrão. Sem analyticsEnabled + HTTPS + aceite explícito,
- * não registra e não transmite eventos, dados pessoais ou identificadores.
- * Não confundir clique em agendamento com agendamento confirmado.
- */
 (() => {
   'use strict';
   const cfg = window.EQUILIBRIO_CONFIG || {};
@@ -25,12 +19,12 @@
   function sendMetric(eventName) {
     if (permission !== 'yes' || !allowedEvents.has(eventName)) return;
     const payload = { event: eventName, source, page: location.pathname.split('/').pop() || 'index.html' };
-    // Sem textos livres, telefone, nome, e-mail ou dados de saúde.
+
     fetch(endpoint.href, {
       method: 'POST', mode: 'cors', credentials: 'omit', keepalive: true,
       headers: {'Content-Type': 'application/json'},
       body: JSON.stringify(payload)
-    }).catch(() => { /* falhas são tratadas pelo serviço analítico, não afetam o formulário */ });
+    }).catch(() => {  });
   }
 
   if (permission !== 'yes' && permission !== 'no') {
@@ -44,7 +38,7 @@
     document.body.append(banner);
     const choose = value => {
       permission = value;
-      try { sessionStorage.setItem('equilibrio_metrics_consent', value); } catch { /* somente sessão atual */ }
+      try { sessionStorage.setItem('equilibrio_metrics_consent', value); } catch {  }
       banner.remove();
     };
     banner.querySelector('#metrics-yes').addEventListener('click', () => choose('yes'));

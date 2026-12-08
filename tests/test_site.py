@@ -1,11 +1,9 @@
-"""Static regression tests for the multipage website."""
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-
 
 class PageParser(HTMLParser):
     def __init__(self):
@@ -28,7 +26,6 @@ class PageParser(HTMLParser):
             self.styles.append(attrs.get("href", ""))
         if tag == "script" and attrs.get("src"):
             self.scripts.append(attrs["src"])
-
 
 class SiteTests(unittest.TestCase):
     def test_pages_and_local_resources(self):
@@ -60,7 +57,6 @@ class SiteTests(unittest.TestCase):
                     [s for s in parser.scripts if s.startswith("js/")],
                     ["js/config.js", "js/main.js", "js/analytics.js"],
                 )
-
 
 if __name__ == "__main__":
     unittest.main()
