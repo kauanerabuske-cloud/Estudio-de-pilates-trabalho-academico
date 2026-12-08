@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Gera sitemap.xml apenas após um domínio real ser registrado.
-Execução: python scripts/gerar_sitemap.py https://dominio-registrado.com.br
+Execução: python scripts/generate-sitemap.py https://dominio-registrado.com.br
 """
 from pathlib import Path
 from urllib.parse import urlparse
 import sys
 from xml.sax.saxutils import escape
 if len(sys.argv) != 2:
-    raise SystemExit("Uso: python scripts/gerar_sitemap.py https://DOMINIO-REAL")
+    raise SystemExit("Uso: python scripts/generate-sitemap.py https://DOMINIO-REAL")
 url=sys.argv[1].rstrip('/')
 p=urlparse(url)
 if p.scheme != 'https' or not p.netloc or p.path or p.query or p.fragment or p.netloc.endswith(('.example','.test','.invalid')):
